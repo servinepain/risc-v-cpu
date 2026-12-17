@@ -1,0 +1,8 @@
+read_verilog -sv sv/*.sv
+hierarchy -check -top multi_cycle_riscv
+proc
+opt
+memory -nomap
+opt
+check -assert
+stat
