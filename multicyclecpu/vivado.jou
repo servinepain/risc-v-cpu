@@ -1,0 +1,155 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Wed Nov 25 23:09:10 2026
+# Process ID: 7688
+# Current directory: C:/Users/chlop/AppData/Roaming/Xilinx/Vivado
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1364
+# Log file: C:/Users/chlop/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file: C:/Users/chlop/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On        :Virtual
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :Apple silicon
+# CPU Frequency     :2000 MHz
+# CPU Physical cores:2
+# CPU Logical cores :2
+# Host memory       :4289 MB
+# Swap memory       :2187 MB
+# Total Virtual     :6476 MB
+# Available Virtual :1376 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/chlop/multicyclecpu/multicyclecpu.xpr
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top multi_cycle_riscv_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+export_ip_user_files -no_script -force
+export_simulation  -directory "C:/Users/chlop/Downloads" -simulator xsim
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+archive_project C:/Users/chlop/Downloads/multicyclecpu_done.xpr.zip -temp_dir C:/Users/chlop/Downloads -force -include_local_ip_cache
+close_sim
+launch_simulation
+launch_simulation
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+close_sim
+launch_simulation
+open_wave_config C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg
+source multi_cycle_riscv_tb.tcl
+save_wave_config {C:/Users/chlop/multicyclecpu/addi_tb_behav.wcfg}
+export_ip_user_files -of_objects  [get_files C:/Users/chlop/multicyclecpu/multicyclecpu.srcs/sim_1/new/addi_tb.vhd] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/Users/chlop/multicyclecpu/multicyclecpu.srcs/sim_1/new/addi_tb.vhd
+archive_project C:/Users/chlop/multicyclecpu_final_for_submission.xpr.zip -temp_dir C:/Users/chlop/Downloads -force -include_local_ip_cache
+close_sim
+archive_project C:/Users/chlop/multicyclecpu_final_for_submission.xpr.zip -temp_dir C:/Users/chlop/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-7688-Virtual -force -include_local_ip_cache

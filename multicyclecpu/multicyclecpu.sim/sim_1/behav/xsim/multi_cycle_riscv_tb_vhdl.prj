@@ -1,0 +1,18 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/program_counter.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_final.xpr/lab3_real/lab3_real.srcs/sources_1/imports/lab3_part1_resources/mux_2to1.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/combined_memory.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/register_32.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_final.xpr/lab3_real/lab3_real.srcs/sources_1/imports/lab3_part1_resources/register_file.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_final.xpr/lab3_real/lab3_real.srcs/sources_1/new/extension_unit.vhd" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/mux_3to1.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_final.xpr/lab3_real/lab3_real.srcs/sources_1/imports/lab3_part1_resources/alu.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_final.xpr/lab3_real/lab3_real.srcs/sources_1/imports/lab3_part1_resources/tri_state_buffer.vhd" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/multi_cycle_datapath.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/multi_cycle_controller.vhdl" \
+"../../../../multicyclecpu.srcs/sources_1/imports/Downloads/lab3_part2_resources/multi_cycle_riscv.vhdl" \
+"../../../../multicyclecpu.srcs/sim_1/imports/lab3_part2_resources/multi_cycle_riscv_tb.vhdl" \
+
+# Do not sort compile order
+nosort
